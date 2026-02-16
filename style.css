@@ -1,0 +1,34 @@
+body {
+font-family: Arial, sans-serif;
+max-width: 800px; 
+margin: 0 auto; 
+padding: 20px; 
+}
+
+button {
+padding: 10px 20px;
+margin: 10px; 
+background: #007bff; 
+color: white; 
+border: none; 
+border-radius: 5px; 
+cursor: pointer; 
+}
+
+button:hover {
+background: #0056b3;
+}
+
+.section { 
+margin: 20px 0; 
+border: 1px solid #ddd; 
+padding: 15px; 
+border-radius: 8px;
+}
+
+.item {
+background: #f8f9fa; 
+padding: 10px; 
+margin: 10px 0; 
+border-radius: 4px; 
+}
